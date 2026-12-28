@@ -35,5 +35,5 @@ virtualenv==21.14.9
 virtualenv-clone==0.5.7
 virtualenvwrapper==4.8.4
 wadllib==1.3.9
-wheel==0.38.4
+wheel==0.48.0
 zope.interface==5.4.0
